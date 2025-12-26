@@ -15,6 +15,8 @@ export default component$(() => {
   return (
     <QwikCityProvider>
       <head>
+        <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.2/dist/mindar-image-aframe.prod.js"></script>
         <meta charset="utf-8" />
         {!isDev && (
           <link
